@@ -1,0 +1,2 @@
+started,outcome,days,first_day,last_day,note
+2026-12-21 17:36,issued,348,2026-01-01,2026-12-14,"new days: weather beyond the range of the fit held at its edge (temperature on 10 Jan, 11 Jan, 12 Jan, 13 Jan, 16 Jul, 29 Aug, 07 Nov, 02 Dec); provisional days: weather beyond the range of the fit held at its edge (temperature on 19 Dec); hourly forecast: weather beyond the range of the fit held at its edge (temperature on 22 Dec, 23 Dec, 24 Dec, 25 Dec, 26 Dec, 27 Dec); the newest trap data are from 2023-05-14, 1310 days before the as-of date"
